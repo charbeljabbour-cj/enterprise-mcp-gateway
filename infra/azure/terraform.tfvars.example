@@ -1,0 +1,7 @@
+location       = "uaenorth"
+project_name   = "mcpgw"
+environment    = "dev"
+tenant_id      = "00000000-0000-0000-0000-000000000000"
+jwt_issuer_url = "https://login.microsoftonline.com/00000000-0000-0000-0000-000000000000/v2.0"
+jwt_audience   = "enterprise-mcp-gateway"
+erp_base_url   = "https://erp-internal.example.internal"

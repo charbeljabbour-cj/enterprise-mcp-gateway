@@ -1,0 +1,6 @@
+aws_region     = "me-central-1"
+project_name   = "mcp-gw"
+environment    = "dev"
+jwt_issuer_url = "https://idp.example.com"
+jwt_audience   = "enterprise-mcp-gateway"
+erp_base_url   = "https://erp-internal.example.internal"
